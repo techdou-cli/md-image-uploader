@@ -1,5 +1,20 @@
 # md-image-uploader | Markdown 图床上传
 
+<!-- techdou-show:begin -->
+
+![Markdown 图床上传 — 批量上传配图并替换文档链接](.github/readme/techdou-show.webp)
+
+批量上传 Markdown 或 HTML 文档引用的本地图片，并生成一份使用图床链接的文档副本。
+
+[查看上传后改写的讲义](examples/sample_lecture.uploaded.md)
+
+**可以这样问**
+
+> 帮我把这份讲义的配图上传到 Cloudflare R2，再给我一份替换好图片链接的文档。
+
+<!-- techdou-show:end -->
+
+
 [English](#english) | [中文](#中文)
 
 ---
